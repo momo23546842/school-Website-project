@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  
+  <title>About Us – Luca’s Loaves</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="home.css">
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+
+<body>
+<header class="site-header">
+  <div class="nav-container">
+    <base href="http://localhost/project/">
+    <div class="left-wrap">
+      <h1 class="logo"><a href="index.html">Luca’s Loaves</a></h1>
+
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="order.html">Order Online</a></li>
+          <li><a href="careers.php">Careers</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    
+    <div class="header-icons">
+      <a href="#" id="menuToggle"  class="menu-btn" aria-label="Menu">☰</a>
+      <a href="cart.php" class="cart-link" aria-label="Cart">
+        🛒<span id="cart-badge" class="cart-badge">0</span>
+      </a>
+    </div>
+  </div>
+</header>
+<div id="backdrop" class="backdrop" hidden></div>
+
+<!-- Drawer -->
+<aside id="drawer" class="drawer" aria-hidden="true" aria-labelledby="drawerTitle">
+  <div class="drawer-header">
+    <h2 id="drawerTitle">Menu</h2>
+    <button type="button" id="drawerClose" class="drawer-close" aria-label="Close menu">×</button>
+  </div>
+  <nav class="drawer-nav" aria-label="Mobile">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="order.html">Order Online</a></li>
+      <li><a href="careers.php">Careers</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li class="divider"></li>
+      <li><a href="cart.php">View Cart</a></li>
+    </ul>
+  </nav>
+</aside>
+
+  <main class="contact">
+    <h2>Contact Us</h2>
+
+    
+    <section class="contact-cards" aria-label="Store details">
+      <article class="card">
+        <h3>Address</h3>
+        
+        <p class="mono" id="addr">Level 2/160 Sussex St, Sydney NSW 2000</p>
+        <div class="map-section">
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3311.656514586887!2d151.20444527549967!3d-33.872829473222936!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b12ae3e1b1e3b41%3A0x5a4b68f97f31e8d9!2sELSIS%20%26%20ECAC%20Sydney!5e0!3m2!1sen!2sau!4v1730118350411!5m2!1sen!2sau"
+    width="600" height="380" style="border:0;" allowfullscreen=""
+    loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+
+  <p class="map-link">
+    <a href="https://www.google.com/maps/place/ELSIS+%26+ECAC+Sydney/" target="_blank" rel="noopener noreferrer">
+      Open in Google Maps →
+    </a>
+  </p>
+</div>
+      </article>
+
+      <article class="card">
+        <h3>Contact</h3>
+        
+        <p>Phone: <a href="tel:+61123456789">+61 12 3456 789</a></p>
+        <p>Email: <a href="mailto:info@lucasloaves.com.au">info@lucasloaves.com.au</a></p>
+        <p>Hours: Mon–Sun 7:00–16:00</p>
+      </article>
+    </section>
+
+    
+    <section class="map-section" aria-label="Map">
+      <small class="map-note">If the map does not load, use the “Open in Google Maps” button above.</small>
+    </section>
+  </main>
+
+  
+  <footer>
+    <h3>Menu</h3>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="order.html">Order Online</a></li>
+        <li><a href="careers.php">Careers</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hours">
+      <h4>Opening Hours</h4>
+      <li>Mon–Sun: 7:00 – 16:00</li>
+      <li>Open 7 days a week</li>
+    </div>
+    <div class="footer-bottom">
+      <small>© 2025 Luca’s Loaves</small>
+    </div>
+  </footer>
+  <script>
+  const btn   = document.getElementById('menuToggle');
+  const draw  = document.getElementById('drawer');
+  const close = document.getElementById('drawerClose');
+  const bg    = document.getElementById('backdrop');
+  let lastFocus = null;
+
+  function openDrawer(){
+    lastFocus = document.activeElement;
+    draw.classList.add('open');
+    bg.hidden = false; bg.classList.add('show');
+    document.body.classList.add('drawer-open');
+    draw.setAttribute('aria-hidden','false');
+    btn?.setAttribute('aria-expanded','true');
+    draw.querySelector('a,button,[tabindex]:not([tabindex="-1"])')?.focus();
+  }
+  function closeDrawer(){
+    draw.classList.remove('open');
+    bg.classList.remove('show');
+    document.body.classList.remove('drawer-open');
+    draw.setAttribute('aria-hidden','true');
+    btn?.setAttribute('aria-expanded','false');
+    setTimeout(()=>{ bg.hidden = true; }, 280);
+    lastFocus?.focus();
+  }
+  btn?.addEventListener('click',e=>{ e.preventDefault(); openDrawer(); });
+  close?.addEventListener('click', closeDrawer);
+  bg?.addEventListener('click', closeDrawer);
+  document.addEventListener('keydown', e=>{ if(e.key==='Escape') closeDrawer(); });
+
+  
+  fetch('cart_count.php',{credentials:'same-origin'})
+    .then(r=>r.json()).then(({count})=>{
+      const el=document.getElementById('cart-badge'); if(el) el.textContent=count;
+    }).catch(()=>{});
+</script>
+</body>
+</html>

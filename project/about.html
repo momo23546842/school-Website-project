@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  
+  <title>About Us – Luca’s Loaves</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="home.css">
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+
+<body>
+<header class="site-header">
+  <div class="nav-container">
+    
+    <div class="left-wrap">
+      <h1 class="logo"><a href="index.html">Luca’s Loaves</a></h1>
+
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="order.html">Order Online</a></li>
+          <li><a href="careers.php">Careers</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    
+    <div class="header-icons">
+      <a href="#" id="menuToggle"  class="menu-btn" aria-label="Menu">☰</a>
+      <a href="cart.php" class="cart-link" aria-label="Cart">
+        🛒<span id="cart-badge" class="cart-badge">0</span>
+      </a>
+    </div>
+  </div>
+</header>
+<div id="backdrop" class="backdrop" hidden></div>
+
+<!-- Drawer -->
+<aside id="drawer" class="drawer" aria-hidden="true" aria-labelledby="drawerTitle">
+  <div class="drawer-header">
+    <h2 id="drawerTitle">Menu</h2>
+    <button type="button" id="drawerClose" class="drawer-close" aria-label="Close menu">×</button>
+  </div>
+  <nav class="drawer-nav" aria-label="Mobile">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="order.html">Order Online</a></li>
+      <li><a href="careers.php">Careers</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li class="divider"></li>
+      <li><a href="cart.php">View Cart</a></li>
+    </ul>
+  </nav>
+</aside>
+
+  <main>
+    <section class="about-us"><h2>About Us</h2></section>
+    <section class="about-luca sourdough-philo">
+  <div class="feature-row">
+    <div class="feature-text">
+      <h2>Luca’s story</h2>
+      <p>
+        Luca began his career as a lifeguard, but after being laid off, he discovered a passion for baking.
+        What started as a small experiment quickly grew into a thriving artisan bakery.
+      </p>
+    </div>
+    <div class="about-luca-feature-img">
+      <img src="images/man-8128287_1280.jpg" alt="Luca baking sourdough bread">
+    </div>
+  </div>
+</section>
+
+<hr class="section-divider">
+
+  <h2>Our Sourdough Story</h2>
+
+  <!-- 01: photo | text -->
+  <div class="feature-row">
+    <div class="feature-img">
+      <img src="images/baking-7395604_1280.jpg" alt="Naturally fermented sourdough">
+    </div>
+    <div class="feature-text">
+      <h3>Natural Fermentation</h3>
+      <p>No commercial yeast — our loaves are naturally fermented for deeper aroma and a gentle rise.</p>
+    </div>
+  </div>
+
+  <!-- 02: text | photo -->
+  <div class="feature-row reverse">
+    <div class="feature-img">
+      <img src="images/dough-6762777_1280.jpg" alt="Hand-kneaded dough">
+    </div>
+    <div class="feature-text">
+      <h3>Hand-Kneaded & Shaped</h3>
+      <p>Every loaf is crafted in-house, shaped by hand for a rustic, artisanal finish.</p>
+    </div>
+  </div>
+
+  <!-- 03: photo | text -->
+  <div class="feature-row">
+    <div class="feature-img">
+      <img src="images/napoli-bread-1614188_1280.jpg" alt="Slow fermentation on bench">
+    </div>
+    <div class="feature-text">
+      <h3>14–17 Hour Process</h3>
+      <p>Slow fermentation develops complex flavor and a light, open crumb.</p>
+    </div>
+  </div>
+
+  <!-- 04: text | photo -->
+  <div class="feature-row reverse">
+    <div class="feature-img">
+      <img src="images/bread-4957679_1280.jpg" alt="Organic flour and filtered water">
+    </div>
+    <div class="feature-text">
+      <h3>Clean Ingredients, Clean Energy</h3>
+      <p>Organic flour and filtered water — baked daily in solar-powered ovens for sustainability.</p>
+    </div>
+  </div>
+
+  <p class="philo-note">
+    Unlike most store-bought breads baked within two hours, our sourdough is easier to digest and full of authentic character.
+  </p>
+</section>
+    
+      <hr class="section-divider">
+
+    <section class="about-values">
+      <h2>Our Values</h2>
+      <p>
+        We believe in real ingredients, honest methods, and the joy of sharing  
+        good bread with our community. 
+      </p>
+      <p>Every loaf we make reflects the care, patience, and passion that started Luca’s journey.</p>
+    </section>
+
+      <hr class="section-divider">
+
+    
+  </main>
+
+  <footer>
+    <h3>Luca’s Loaves</h3>
+    <nav class="footer-nav">
+      <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="order.html">Order Online</a></li>
+          <li><a href="careers.php">Careers</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="hours">
+      <h4>Opening Hours</h4>
+      <li>Mon–Sun: 7:00 – 16:00</li>
+      <li>Open 7 days a week</li>
+    </div>
+    <div class="footer-bottom">
+      <small>© 2025 Luca’s Loaves</small>
+    </div>
+  </footer>
+  <script>
+  const btn   = document.getElementById('menuToggle');
+  const draw  = document.getElementById('drawer');
+  const close = document.getElementById('drawerClose');
+  const bg    = document.getElementById('backdrop');
+  let lastFocus = null;
+
+  function openDrawer(){
+    lastFocus = document.activeElement;
+    draw.classList.add('open');
+    bg.hidden = false; bg.classList.add('show');
+    document.body.classList.add('drawer-open');
+    draw.setAttribute('aria-hidden','false');
+    btn?.setAttribute('aria-expanded','true');
+    draw.querySelector('a,button,[tabindex]:not([tabindex="-1"])')?.focus();
+  }
+  function closeDrawer(){
+    draw.classList.remove('open');
+    bg.classList.remove('show');
+    document.body.classList.remove('drawer-open');
+    draw.setAttribute('aria-hidden','true');
+    btn?.setAttribute('aria-expanded','false');
+    setTimeout(()=>{ bg.hidden = true; }, 280);
+    lastFocus?.focus();
+  }
+  btn?.addEventListener('click',e=>{ e.preventDefault(); openDrawer(); });
+  close?.addEventListener('click', closeDrawer);
+  bg?.addEventListener('click', closeDrawer);
+  document.addEventListener('keydown', e=>{ if(e.key==='Escape') closeDrawer(); });
+
+  
+  fetch('cart_count.php',{credentials:'same-origin'})
+    .then(r=>r.json()).then(({count})=>{
+      const el=document.getElementById('cart-badge'); if(el) el.textContent=count;
+    }).catch(()=>{});
+</script>
+</body>
+</html>
